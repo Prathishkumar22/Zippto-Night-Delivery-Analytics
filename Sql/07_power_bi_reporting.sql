@@ -218,3 +218,5 @@ UNION ALL
 
 SELECT 'Dim Hour', COUNT(*)
 FROM reporting.dim_hour;
+
+-- power bi reporting views for star schema data model created successfully
